@@ -154,7 +154,7 @@
           </p>
           <p>
             <span class="tldr-emoji">📏</span>
-            <span class="tldr-label"><a href="#llmcert" class="tldr-link"><span class="smallcaps">LLMCert</span></a></span>       is a family of certification frameworks for <b>counterfactual fairness</b>, <b>robust reading comprehension</b>, and <b>agentic tool-selection reliability</b>.
+            <span class="tldr-label"><a href="#llmcert" class="tldr-link"><span class="smallcaps">LLMCert</span></a></span>       is a family of certification frameworks for <b>counterfactual fairness</b>, <b>robust reading comprehension</b>, <b>safety of multiturn dialogue</b> and <b>agentic tool-selection reliability</b>.
           </p>
           <p>
             <span class="tldr-emoji">🧩</span>
@@ -260,6 +260,29 @@
               </figure>
             </div>
 
+            <!-- C3LLM -->
+            <div class="c3llm-card">
+              <p>
+                <span class="llmcert-venue"><em>ICLR 2026</em></span>
+              </p>
+              <h3 class="title is-4 has-text-centered">Certifying Certifying Risk in Conversation</h3>
+              <details>
+                <summary>
+                  <span class="summary-pill">Read summary</span>
+                  <a href="https://www.amazon.science/blog/how-catastrophic-is-your-llm" class="summary-pill">Blog</a>
+                  <a href="https://openreview.net/forum?id=yt9TW2WtpG" class="summary-pill">Paper</a>
+                  <a href="https://github.com/uiuc-focal-lab/C3LLM" class="summary-pill">Code</a>
+                </summary>
+                <p>
+                  C3LLM bounds the probability of an LLM generating catastrophic responses under multi-turn conversation distributions with statistical guarantees. We model multi-turn conversations as probability distributions over query sequences, represented by a Markov process on a query graph whose edges encode semantic similarity to capture realistic conversational flow, and quantify catastrophic risks using confidence intervals. We define several inexpensive and practical distributions—random node, graph path, and adaptive with rejection. Our results demonstrate that these distributions can reveal substantial catastrophic risks in frontier models, with certified lower bounds as high as 70% for the worst model, highlighting the urgent need for improved safety training strategies in frontier LLMs.
+                </p>
+              </details>
+              <figure>
+                <img src="static/images/c3llm.png" alt="C3LLM" style="width:80%; margin: 0 auto; display:block;">
+                <figcaption></figcaption>
+              </figure>
+            </div>
+
             <!-- LLMCert-T -->
             <div class="llmcert-card">
               <p class="llmcert-venue"><em>AIWILD @ ICLR 2026</em></p>
@@ -292,6 +315,9 @@
       <div class="column">
         <h2 class="title is-3">Media coverage</h2>
         <div class="content has-text-justified">
+          <li>
+            <b>[Dec 2025]</b> C3LLM is used within Amazon Nova's official evaluation suite. More information here: <a href="https://www.amazon.science/publications/amazon-nova-2-multimodal-reasoning-and-generation-models" style="color: rgb(0, 187, 255);">https://www.amazon.science/publications/amazon-nova-2-multimodal-reasoning-and-generation-models</a>.
+          </li>
           <li>
             <b>[Sep 2024]</b> IBM references LLMCert-B (QuaCer-B) <a href="https://www.ibm.com/think/insights/ai-ethics-tools" style="color: rgb(0, 187, 255);">https://www.ibm.com/think/insights/ai-ethics-tools</a> as a provable measure for LLM bias.
           </li>
@@ -340,6 +366,13 @@
           </div>
           <div class="contrib-item">
             <div class="contrib-avatar">
+              <img src="static/images/ppl/Chengxiao_Wang.png" alt="Chengxiao Wang">
+            </div>
+            <p class="contrib-name">Chengxiao Wang</p>
+            <p class="contrib-affil">UIUC</p>
+          </div>
+          <div class="contrib-item">
+            <div class="contrib-avatar">
               <img src="static/images/ppl/Sayan_Ranu.png" alt="Sayan Ranu">
             </div>
             <p class="contrib-name">Sayan Ranu</p>
@@ -375,6 +408,13 @@
               <img src="static/images/ppl/Morteza_Ziyadi.png" alt="Morteza Ziyadi">
             </div>
             <p class="contrib-name">Morteza Ziyadi</p>
+            <p class="contrib-affil">Amazon</p>
+          </div>
+          <div class="contrib-item">
+            <div class="contrib-avatar">
+              <img src="static/images/ppl/Weitong_Ruan.png" alt="Weitong Ruan">
+            </div>
+            <p class="contrib-name">Weitong Ruan</p>
             <p class="contrib-affil">Amazon</p>
           </div>
           <div class="contrib-item">
