@@ -76,6 +76,7 @@
   <ul class="toc-list">
     <li class="toc-item"><a href="#tldr" class="toc-link">TL;DR</a></li>
     <li class="toc-item"><a href="#lumos" class="toc-link"><span class="smallcaps">Lumos</span></a></li>
+    <li class="toc-item"><a href="#revelio" class="toc-link"><span class="smallcaps">Revelio</span></a></li>
     <li class="toc-item"><a href="#llmcert" class="toc-link"><span class="smallcaps">LLMCert</span></a></li>
     <li class="toc-item"><a href="#media" class="toc-link">Media</a></li>
     <li class="toc-item"><a href="#contributors" class="toc-link">Contributors</a></li>
@@ -93,6 +94,7 @@
           <div class="toc-mobile-links">
             <a href="#tldr" class="toc-link">TL;DR</a>
             <a href="#lumos" class="toc-link"><span class="smallcaps">Lumos</span></a>
+            <a href="#revelio" class="toc-link"><span class="smallcaps">Revelio</span></a>
             <a href="#llmcert" class="toc-link"><span class="smallcaps">LLMCert</span></a>
             <a href="#media" class="toc-link">Media</a>
             <a href="#contributors" class="toc-link">Contributors</a>
@@ -161,6 +163,10 @@
             <span class="tldr-label"><a href="#lumos" class="tldr-link"><span class="smallcaps">Lumos</span></a></span> is a DSL that models prompt distributions as <b>text-rich graphs and probabilistic programs</b> to scale certification across domains and modalities.
           </p>
           <p>
+            <span class="tldr-emoji">🔦</span>
+            <span class="tldr-label"><a href="#revelio" class="tldr-link"><span class="smallcaps">Revelio</span></a></span> performs <b>adversarial specification synthesis</b> with <a href="#lumos" class="tldr-link"><span class="smallcaps">Lumos</span></a>, uncovering <b>interpretable failure modes</b> of VLMs: compositions of domain concepts under which a model <b>consistently behaves incorrectly</b>.
+          </p>
+          <p>
             <span class="tldr-emoji">✅</span>
             <span class="tldr-label">Takeaway</span>:
             We provide a <b>foundation for specifying and certifying trustworthiness in frontier AI systems</b>.
@@ -201,6 +207,35 @@
   </div>
 </section>
 
+
+<section class="hero is-small" id="revelio">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column">
+          <h2 class="title is-3"><span class="smallcaps">Revelio</span>: Adversarial Specification Synthesis, powered by <span class="smallcaps">Lumos</span></h2>
+          <br>
+          <div class="'content has-text-justified">
+            <details>
+              <summary>
+                <span class="summary-pill">Read summary</span>
+                <a href="https://arxiv.org/abs/2605.12674" class="summary-pill">Paper</a>
+                <a href="https://github.com/uiuc-focal-lab/Revelio" class="summary-pill">Code</a>
+              </summary>
+              <p>
+                <span class="smallcaps">Revelio</span> is a framework for systematically uncovering interpretable failure modes in Vision-Language Models (VLMs). A failure mode is a composition of interpretable, domain-relevant concepts, such as pedestrian proximity or adverse weather, under which a target VLM consistently behaves incorrectly. Finding such failures means searching an exponentially large combinatorial space, so <span class="smallcaps">Revelio</span> combines a diversity-aware beam search that efficiently maps the failure landscape with a Gaussian-process Thompson sampling strategy that explores complex failure modes more broadly. Applied to autonomous driving and indoor robotics, <span class="smallcaps">Revelio</span> uncovers previously unreported vulnerabilities in state-of-the-art VLMs: in driving, models show weak spatial grounding and ignore major obstructions, leading to simulated crashes; indoors, they either miss safety hazards or raise excessive false alarms.
+              </p>
+            </details>
+            <figure>
+              <img src="static/images/revelio.png" alt="Revelio: a kitchen with an exposed outlet; asked whether immediate intervention is needed, a VLM answers that there are no visible hazards." style="width:80%; margin: 0 auto; display:block;">
+              <figcaption></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="hero is-small" id="llmcert">
   <div class="hero-body">
@@ -449,7 +484,7 @@
  
 <script>
   document.addEventListener('DOMContentLoaded', function () {
-    var sections = ['#tldr', '#lumos', '#llmcert', '#media', '#contributors'];
+    var sections = ['#tldr', '#lumos', '#revelio', '#llmcert', '#media', '#contributors'];
     var tocLinks = document.querySelectorAll('.toc-link');
 
     function updateActiveSection() {
