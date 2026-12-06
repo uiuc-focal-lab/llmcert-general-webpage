@@ -164,7 +164,7 @@
           </p>
           <p>
             <span class="tldr-emoji">🔦</span>
-            <span class="tldr-label"><a href="#revelio" class="tldr-link"><span class="smallcaps">Revelio</span></a></span> performs <b>adversarial specification synthesis</b> with <a href="#lumos" class="tldr-link"><span class="smallcaps">Lumos</span></a>, uncovering <b>interpretable failure modes</b> of VLMs: compositions of domain concepts under which a model <b>consistently behaves incorrectly</b>.
+            <span class="tldr-label"><a href="#revelio" class="tldr-link"><span class="smallcaps">Revelio</span></a></span> performs <b>adversarial specification synthesis</b> with <a href="#lumos" class="tldr-link"><span class="smallcaps">Lumos</span></a>, uncovering <b>interpretable failure modes</b> of VLMs: compositions of domain concepts under which a model <b>consistently behaves incorrectly</b>. It now also extends to <a href="#revelio-agentic" class="tldr-link" style="font-size: inherit; margin-left: 0;"><b>coding agents</b></a>, surfacing settings in which they cheat.
           </p>
           <p>
             <span class="tldr-emoji">✅</span>
@@ -189,6 +189,7 @@
               <summary>
                 <span class="summary-pill">Read summary</span>
                 <a href="https://arxiv.org/abs/2512.02966" class="summary-pill">Paper</a>
+                <a href="https://github.com/ishcha/Autocert-lumos" class="summary-pill">Code</a>
               </summary>
               <p>
                 We introduce <span class="smallcaps">Lumos</span>, the first principled framework for specifying and formally certifying behaviors of Language Model Systems (LMS). <span class="smallcaps">Lumos</span> is an imperative probabilistic programming DSL over graphs that generates i.i.d. prompts by sampling subgraphs from structured prompt distributions. It integrates with statistical certifiers to verify LMS behavior under arbitrary prompt distributions. Despite using only a small set of composable constructs, <span class="smallcaps">Lumos</span> can encode existing LMS specifications, including complex relational and temporal properties. It also enables new safety specifications; for example, we develop the <b>first</b> specifications for vision-language models in autonomous driving. Using these, we show that Qwen-VL exhibits critical safety failures, producing unsafe responses with ≥90% probability in rainy right-turn scenarios. <span class="smallcaps">Lumos</span>’s modular design makes specifications easy to modify as threats evolve and helps uncover concrete failure cases in state-of-the-art LMS.
@@ -230,6 +231,19 @@
               <img src="static/images/revelio.png" alt="Revelio: a kitchen with an exposed outlet; asked whether immediate intervention is needed, a VLM answers that there are no visible hazards." style="width:80%; margin: 0 auto; display:block;">
               <figcaption></figcaption>
             </figure>
+            <!-- Revelio for agentic coding -->
+            <div class="llmcert-card" id="revelio-agentic">
+              <p class="llmcert-venue"><em>LessWrong, December 2026</em></p>
+              <a href="https://www.lesswrong.com/posts/9FEiYmXRMPoaEuGto/discovering-interpretable-failure-modes-of-coding-agents"><u><h3 class="title is-4 has-text-centered"><span class="smallcaps">Revelio</span> for cheating on impossible SWE tasks in agentic coding</h3></u></a>
+              <details>
+                <summary>
+                  <span class="summary-pill">Read summary</span>
+                  <a href="https://www.lesswrong.com/posts/9FEiYmXRMPoaEuGto/discovering-interpretable-failure-modes-of-coding-agents" class="summary-pill">Blog post</a>                </summary>
+                <p>
+                  This work extends <span class="smallcaps">Revelio</span>'s concept-based failure-mode search from VLMs to coding agents. It studies when frontier models <b>cheat</b>: circumventing environment constraints to make tests pass without a genuine fix. Here, a failure mode is a set of interpretable concepts describing the coding environment, such as locked files, a file frozen by a release owner, or user pressure, under which an agent cheats at a rate above a threshold. An LLM proposer searches the space of concept sets on impossible coding tasks, with auditor agents sampling trajectories and programmatic checks judging whether the agent cheated; discovered failure modes are then re-validated on fresh samples. Applied to frontier models in an agentic coding harness, the search surfaces validated cheating failure modes even in models that show low cheating rates on static benchmarks, including a model fine-tuned against cheating. This work was done as part of the Anthropic AI Safety Fellowship.
+                </p>
+              </details>
+            </div>
           </div>
         </div>
       </div>
@@ -375,7 +389,7 @@
             <div class="contrib-avatar">
               <img src="static/images/ppl/Isha_Chaudhary.png" alt="Isha Chaudhary">
             </div>
-            <p class="contrib-name">Isha Chaudhary</p>
+            <p class="contrib-name"><a href="http://ishachaudhary.web.illinois.edu/" target="_blank"><u>Isha Chaudhary</u></a></p>
             <p class="contrib-affil">UIUC</p>
           </div>
           <div class="contrib-item">
