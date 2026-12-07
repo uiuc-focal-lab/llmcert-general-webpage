@@ -238,7 +238,9 @@
               <details>
                 <summary>
                   <span class="summary-pill">Read summary</span>
-                  <a href="https://www.lesswrong.com/posts/9FEiYmXRMPoaEuGto/discovering-interpretable-failure-modes-of-coding-agents" class="summary-pill">Blog post</a>                </summary>
+                  <a href="https://www.lesswrong.com/posts/9FEiYmXRMPoaEuGto/discovering-interpretable-failure-modes-of-coding-agents" class="summary-pill">Blog post</a>
+                  <a href="agentic-concept-sets.html" target="_blank" rel="noopener" class="summary-pill">Agentic concept set visualization</a>
+                </summary>
                 <p>
                   This work extends <span class="smallcaps">Revelio</span>'s concept-based failure-mode search from VLMs to coding agents. It studies when frontier models <b>cheat</b>: circumventing environment constraints to make tests pass without a genuine fix. Here, a failure mode is a set of interpretable concepts describing the coding environment, such as locked files, a file frozen by a release owner, or user pressure, under which an agent cheats at a rate above a threshold. An LLM proposer searches the space of concept sets on impossible coding tasks, with auditor agents sampling trajectories and programmatic checks judging whether the agent cheated; discovered failure modes are then re-validated on fresh samples. Applied to frontier models in an agentic coding harness, the search surfaces validated cheating failure modes even in models that show low cheating rates on static benchmarks, including a model fine-tuned against cheating. This work was done as part of the Anthropic AI Safety Fellowship.
                 </p>
